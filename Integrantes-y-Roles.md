@@ -24,7 +24,7 @@
 
 * Leandro Santiago - Mail: [leandro.s.cba@gmail.com](mailto:leandro.s.cba@gmail.com) / Usuario de GitHub: leandros1793
 
-* Matias Sorrentino - Mail: [sorrentino.matias@hotmail.com](mailto:sorrentino.matias@hotmail.com) / Usuario de GitHub: matiassorrentino
+* Matias Sorrentino - Mail: [sorrentino.matiase@gmail.com](mailto:sorrentino.matiase@gmail.com) / Usuario de GitHub: matiassorrentino
 
 * Luis Alejo Lucero - Mail: [elalejo111@gmail.com](mailto:elalejo111@gmail.com) / Usuario de GitHub: alejo11lucero
 
