@@ -39,4 +39,13 @@ Contiene el detalle de pruebas realizadas, casos cubiertos, y validaciones de fu
 ## Sobre el proyecto
 
 El desarrollo fue llevado adelante bajo metodología **Scrum**, dividiendo el trabajo en sprints cortos con entregables funcionales.  
-Se utilizó una arquitectura de capas para favorecer
+Se utilizó una arquitectura de capas para favorecer la separación de responsabilidades, reutilización de código y escalabilidad del sistema.
+
+Toda la documentación aquí presentada fue elaborada colaborativamente y actualizada durante el desarrollo del proyecto.
+
+---
+
+## Acceso al Código Fuente
+
+Repositorio principal del proyecto en GitHub:  
+[https://github.com/ReservasMedicasMobile/ReservasMedicasFinal2025](https://github.com/ReservasMedicasMobile/ReservasMedicasFinal2025)
