@@ -1,4 +1,4 @@
-# Proyecto Final - Reservas Médicas
+****
 
 Bienvenidos a la Wiki oficial del proyecto **Reservas Médicas**, desarrollado como solución integral para la gestión de turnos médicos, tanto en su versión web como móvil.
 
