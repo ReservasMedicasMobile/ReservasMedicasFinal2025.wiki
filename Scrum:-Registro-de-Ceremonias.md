@@ -1,5 +1,3 @@
-# Scrum: Registro de Ceremonias
-
 ## Índice de Ceremonias
 
 1. **Sprint 0**
