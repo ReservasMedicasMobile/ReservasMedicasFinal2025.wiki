@@ -4,6 +4,6 @@ Junto con las historias, los Criterios de Aceptación especifican las condicione
 
 La combinación de Historias de Usuario y Criterios de Aceptación no solo facilita la comunicación entre el equipo de desarrollo y las partes interesadas, sino que también promueve una comprensión compartida de los objetivos del proyecto. Esto es crucial para garantizar que el producto final no solo cumpla con los requisitos funcionales, sino que también proporcione una experiencia satisfactoria para el usuario.
 
-[Historia de Usuarios](https://docs.google.com/document/d/1gAV0gEQTH8Ia7NQOyFy6jm3tiQuDyb39g3VdJFVrnZc/edit?usp=sharing)
+[Historia de Usuarios y Criterios de Aceptacion](https://docs.google.com/document/d/1gAV0gEQTH8Ia7NQOyFy6jm3tiQuDyb39g3VdJFVrnZc/edit?usp=sharing)
 
 
