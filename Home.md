@@ -24,8 +24,7 @@ Listado de los miembros del equipo, con sus respectivos roles y participación e
 
 ### 4. Historias de Usuario y Criterios de Aceptación  
 Requerimientos redactados en formato ágil con sus respectivos criterios de validación.  
-[Ver historias de usuario](./Historias-de-usuario-y-criterios-de-aceptacion)
-[US](https://docs.google.com/document/d/1gAV0gEQTH8Ia7NQOyFy6jm3tiQuDyb39g3VdJFVrnZc/edit?tab=t.0#heading=h.e3apejlcnaou)
+[Ver historias de usuario](https://docs.google.com/document/d/1gAV0gEQTH8Ia7NQOyFy6jm3tiQuDyb39g3VdJFVrnZc/edit?tab=t.0#heading=h.e3apejlcnaou)
 
 ### 5. Registro de Ceremonias (Scrum)  
 Planificación, seguimiento, retrospectivas y decisiones tomadas en cada Sprint.  
