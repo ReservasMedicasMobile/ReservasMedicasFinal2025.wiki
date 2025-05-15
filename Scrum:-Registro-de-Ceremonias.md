@@ -19,9 +19,9 @@
 
 ---
 
-## Sprint 0
+### Sprint 0
 
-### Planning
+## Planning
 
 **Fecha:** Martes 15/04/2025
 
