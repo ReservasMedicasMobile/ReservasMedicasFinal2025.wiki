@@ -128,8 +128,8 @@ Plan de acción:
 * Priorizar tareas que permitan avanzar con entregables concretos para mantener la motivación del equipo
 * Establecer canales claros de comunicación y protocolos para pedir ayuda cuando sea necesario
 
-#Sprint 1
-##Planning
+# Sprint 1
+## Planning
 Fecha: 28/04/2025
 Participantes:
 
@@ -155,7 +155,7 @@ La planning tuvo como temas destacados:
 * Asignación de tareas específicas para cada miembro, enfocadas en el desarrollo de funcionalidades clave
 * Estimación de tiempos y plazos para cada tarea, con un calendario para cumplir con los entregables
 
-Daily 1
+## Daily 1
 Fecha: 02/05/2025
 
 Participantes:
@@ -186,7 +186,7 @@ Conclusión:
 
 El equipo avanza conforme a lo planificado, con buena comunicación y coordinación. Se mantienen los tiempos estimados y se refuerza el compromiso para cumplir con los objetivos del sprint
 
-Daily 2
+## Daily 2
 Fecha: 06/05/2024
 
 Participantes:
@@ -218,7 +218,7 @@ Dificultades para incorporar la pasarela de pago
 Conclusión:
 La reunión permitió evaluar el progreso y detectar los principales desafíos que debemos enfrentar para no retrasar el sprint. Vamos a continuar trabajando para cumplimentar las tareas en el lapso establecido.
 
-Daily 3
+## Daily 3
 Fecha: 13/05/2025
 
 Participantes:
