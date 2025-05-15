@@ -3,8 +3,7 @@
 1. **Sprint 0**
    - [Planning Sprint 0](#ceremonia-de-planning--sprint-0)
    - [Daily](#ceremonia-de-planning--sprint-0)
-   - Review Sprint 0 (próximamente)
-   - Retrospective Sprint 0 (próximamente)
+   - [Retrospective](#ceremonia-de-planning--sprint-0)
 
 2. **Sprint 1** (próximamente)
    - Planning Sprint 1
@@ -63,4 +62,69 @@ Decisiones tomadas
 
 ---
 
+## Daily 1
+
+Fecha: 18/04/2025
+
+Participantes: 
+
+* Jon Arias (Scrum Master) 
+* Mónica Antich 
+* Jesica Aramayo 
+* Matías Sorrentino 
+* Alejo Lucero 
+* Daniel Segall 
+* Axel Cardozo 
+* Florencia Maldonado 
+* Leandro Santiago 
+
+Temas tratados: 
+ 
+* Verificación de los puntos solicitados para el sprint 0 
+* Verificación de la documentación existente 
+* Revisión del documento IEEE 830 
+* Verificamos datos personales y de contacto de los integrantes del equipo para poder hacer la entrega de lo solicitado en el requerimiento
+
+Obstáculos: 
+No hemos enfrentado inconvenientes. 
+
+Conclusión:
+Este sprint inicial fue fundamental para acercarnos al proyecto, alinearnos como equipo y establecer una base sólida para el trabajo futuro. Nos permitió clarificar aspectos clave, definir roles y responsabilidades, y organizar los recursos y tiempos de manera eficiente. Gracias a este proceso, contamos con una hoja de ruta más clara que nos ayudará a avanzar con foco y coordinación hacia el cumplimiento de los requerimientos planteados, minimizando riesgos y optimizando esfuerzos.
+
+## Retrospective
+Fecha: 23/04/2025
+
+Participantes:
+
+* Jon Arias (Scrum Master) 
+* Mónica Antich 
+* Jesica Aramayo 
+* Matías Sorrentino 
+* Alejo Lucero 
+* Daniel Segall 
+* Axel Cardozo 
+* Florencia Maldonado 
+* Leandro Santiago 
+
+Qué salió bien:
+
+* Análisis claro y detallado de la conformación y roles del equipo.
+* Revisión del proyecto y comprensión común de los objetivos.
+* Buena predisposición para organizar el trabajo y definir responsabilidades.
+* Se realizó una planificación inicial de tiempos realista y acorde a la disponibilidad del equipo.
+* Comunicación fluida para coordinar próximos pasos y establecer metas claras.
+
+Qué podemos mejorar:
+
+* Profundizar en la definición de roles para evitar solapamientos o tareas sin asignar.
+* Mejorar el seguimiento de las tareas planificadas para mantener el ritmo desde el inicio.
+* Coordinar con mayor anticipación la disponibilidad de cada miembro para evitar conflictos de horarios.
+* Generar espacios para aclarar dudas sobre el proyecto y las herramientas a utilizar antes de avanzar.
+
+Plan de acción:
+
+* Formalizar y documentar los roles y responsabilidades para consulta rápida.
+* Definir y calendarizar reuniones regulares para monitorear avances y resolver bloqueos.
+* Priorizar tareas que permitan avanzar con entregables concretos para mantener la motivación del equipo.
+* Establecer canales claros de comunicación y protocolos para pedir ayuda cuando sea necesario.
 
