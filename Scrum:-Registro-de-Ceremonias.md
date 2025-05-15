@@ -108,23 +108,140 @@ Participantes:
 
 Qué salió bien:
 
-* Análisis claro y detallado de la conformación y roles del equipo.
-* Revisión del proyecto y comprensión común de los objetivos.
-* Buena predisposición para organizar el trabajo y definir responsabilidades.
-* Se realizó una planificación inicial de tiempos realista y acorde a la disponibilidad del equipo.
-* Comunicación fluida para coordinar próximos pasos y establecer metas claras.
+* Análisis claro y detallado de la conformación y roles del equipo
+* Revisión del proyecto y comprensión común de los objetivos
+* Buena predisposición para organizar el trabajo y definir responsabilidades
+* Se realizó una planificación inicial de tiempos realista y acorde a la disponibilidad del equipo
+* Comunicación fluida para coordinar próximos pasos y establecer metas claras
 
 Qué podemos mejorar:
 
-* Profundizar en la definición de roles para evitar solapamientos o tareas sin asignar.
-* Mejorar el seguimiento de las tareas planificadas para mantener el ritmo desde el inicio.
-* Coordinar con mayor anticipación la disponibilidad de cada miembro para evitar conflictos de horarios.
-* Generar espacios para aclarar dudas sobre el proyecto y las herramientas a utilizar antes de avanzar.
+* Profundizar en la definición de roles para evitar solapamientos o tareas sin asignar
+* Mejorar el seguimiento de las tareas planificadas para mantener el ritmo desde el inicio
+* Coordinar con mayor anticipación la disponibilidad de cada miembro para evitar conflictos de horarios
+* Generar espacios para aclarar dudas sobre el proyecto y las herramientas a utilizar antes de avanzar
 
 Plan de acción:
 
-* Formalizar y documentar los roles y responsabilidades para consulta rápida.
-* Definir y calendarizar reuniones regulares para monitorear avances y resolver bloqueos.
-* Priorizar tareas que permitan avanzar con entregables concretos para mantener la motivación del equipo.
-* Establecer canales claros de comunicación y protocolos para pedir ayuda cuando sea necesario.
+* Formalizar y documentar los roles y responsabilidades para consulta rápida
+* Definir y calendarizar reuniones regulares para monitorear avances y resolver bloqueos
+* Priorizar tareas que permitan avanzar con entregables concretos para mantener la motivación del equipo
+* Establecer canales claros de comunicación y protocolos para pedir ayuda cuando sea necesario
 
+#Sprint 1
+##Planning
+Fecha: 28/04/2025
+Participantes:
+
+* Jon Arias (Scrum Master)
+* Mónica Antich
+* Jesica Aramayo
+* Matías Sorrentino
+* Alejo Lucero
+* Daniel Segall
+* Axel Cardozo
+* Florencia Maldonado
+* Leandro Santiago
+
+La planning tuvo como temas destacados:
+
+* Revisión y análisis de los requerimientos del sprint
+* Definición de los requerimientos funcionales
+* Revisión del contenido existente y su relevancia para la planificación del sprint
+* Reafirmación de roles dentro del equipo
+* Identificación de fortalezas y habilidades para la asignación adecuada de tareas
+* Definición de la estructura y organización de la Wiki, asegurando fácil acceso a la información relevante
+* Generación y carga inicial de historias de usuario con criterios de aceptación preliminares
+* Asignación de tareas específicas para cada miembro, enfocadas en el desarrollo de funcionalidades clave
+* Estimación de tiempos y plazos para cada tarea, con un calendario para cumplir con los entregables
+
+Daily 1
+Fecha: 02/05/2025
+
+Participantes:
+
+* Jon Arias (Scrum Master)
+* Mónica Antich
+* Jesica Aramayo
+* Matías Sorrentino
+* Alejo Lucero
+* Daniel Segall
+* Axel Cardozo
+* Florencia Maldonado
+* Leandro Santiago
+
+Temas tratados:
+
+* Revisión del avance de las tareas planificadas en el Sprint 1
+* Evaluación del desarrollo del catálogo de productos y servicios
+* Seguimiento del progreso en las funcionalidades de registro, login y CRUD
+* Confirmación del cumplimiento de plazos para las próximas tareas
+* Verificación del criterio estético de la web
+
+Obstáculos:
+
+No se identificaron inconvenientes relevantes en esta etapa.
+
+Conclusión:
+
+El equipo avanza conforme a lo planificado, con buena comunicación y coordinación. Se mantienen los tiempos estimados y se refuerza el compromiso para cumplir con los objetivos del sprint
+
+Daily 2
+Fecha: 06/05/2024
+
+Participantes:
+
+* Jon Arias (Scrum Master)
+* Mónica Antich
+* Jesica Aramayo
+* Matías Sorrentino
+* Alejo Lucero
+* Daniel Segall
+* Axel Cardozo
+* Florencia Maldonado
+* Leandro Santiago
+
+Temas tratados:
+
+* Revisión de los avances en el desarrollo de la web: progreso en el CRUD de usuarios y productos
+* Identificación de obstáculos técnicos y organizativos encontrados hasta la fecha
+* Discusión sobre dificultades en la integración de funcionalidades y ajustes en las historias de usuario
+* Ajustes en la planificación y redistribución de tareas para mantener el ritmo de trabajo
+* Revisión de las tareas referentes a pasarela de pago
+
+Obstáculos:
+
+Necesidad de acelerar la documentación para mantener alineación en el proyecto
+Actualización de la wiki
+Dificultades para incorporar la pasarela de pago
+
+Conclusión:
+La reunión permitió evaluar el progreso y detectar los principales desafíos que debemos enfrentar para no retrasar el sprint. Vamos a continuar trabajando para cumplimentar las tareas en el lapso establecido.
+
+Daily 3
+Fecha: 13/05/2025
+
+Participantes:
+
+* Jon Arias (Scrum Master)
+* Matías Sorrentino
+* Alejo Lucero
+* Daniel Segall
+* Florencia Maldonado
+* Leandro Santiago
+
+Temas tratados:
+
+Revisión del estado de avance de los desarrollos actuales.
+Discusión sobre el impacto y ajustes necesarios tras la salida de tres compañeros del equipo: Mónica Antich, Jesica Aramayo y Axel Cardozo.
+Reasignación de tareas para cubrir las responsabilidades de los compañeros que abandonaron el proyecto.
+Evaluación de la carga de trabajo y posible replanificación para mantener el ritmo del sprint.
+Recordatorio de la importancia de la comunicación constante y apoyo mutuo en esta etapa.
+
+Obstáculos:
+
+El mayor obstáculo es afrontar la pérdida de recursos, que afecta la distribución de tareas y el ritmo de trabajo.
+
+Conclusión:
+
+Aunque la salida de los compañeros supone un desafío, el equipo se propuso continuar dando el máximo y se pone a disposición para reorganizarse y continuar avanzando. Se tomarán medidas para optimizar el trabajo restante y asegurar que los objetivos del sprint se cumplan dentro de los plazos establecidos.
