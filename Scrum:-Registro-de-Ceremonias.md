@@ -22,7 +22,7 @@
 
 ## Sprint 0
 
-### Ceremonia de Planning – Sprint 0
+### Planning
 
 **Fecha:** Martes 15/04/2025
 
@@ -37,11 +37,11 @@
 * Luis Alejo Lucero (Developer)
 * Axel Cardozo (Developer)
 
-#### Objetivo del Sprint 0
+Objetivo del Sprint 0
 
 Organizar la estructura general del proyecto, asignar responsabilidades, definir la estrategia de documentación, y dejar establecida la base colaborativa para las siguientes etapas de desarrollo.
 
-#### Tareas planificadas y responsables
+Tareas planificadas y responsables
 
 | Tarea | Responsable(s) | Estado |
 |-------|----------------|--------|
@@ -54,7 +54,7 @@ Organizar la estructura general del proyecto, asignar responsabilidades, definir
 | Análisis comparativo de los proyectos anteriores (web y mobile), observando faltantes y mejoras | Florencia Maldonado / Leandro Santiago / Axel Cardozo | Completo |
 | Estructura inicial del registro de ceremonias Scrum en Wiki | Jon Jonathan Arias | Completo |
 
-#### Decisiones tomadas
+Decisiones tomadas
 
 * Se realizará una reunión de seguimiento semanal por Google Meet.
 * Se utilizará WhatsApp como canal operativo y GitHub Projects como tablero visual.
@@ -63,4 +63,4 @@ Organizar la estructura general del proyecto, asignar responsabilidades, definir
 
 ---
 
-<!-- Aquí se agregarán las próximas ceremonias -->
+
