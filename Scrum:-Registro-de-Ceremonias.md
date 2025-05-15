@@ -2,7 +2,7 @@
 
 1. **Sprint 0**
    - [Planning Sprint 0](#ceremonia-de-planning--sprint-0)
-   - Daily Scrum (próximamente)
+   - [Daily](#ceremonia-de-planning--sprint-0)
    - Review Sprint 0 (próximamente)
    - Retrospective Sprint 0 (próximamente)
 
