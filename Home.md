@@ -16,7 +16,7 @@ Explicación visual de las capas que conforman el sistema: presentación (web/ap
 
 ### 2. Documento IEEE-830  
 Contiene el análisis completo de requerimientos funcionales y no funcionales, estructura del sistema y definiciones técnicas.  
-[Acceder al documento IEEE-830](./Documento-IEEE-830)
+[Acceder al documento IEEE-830](https://docs.google.com/document/d/1FaxJyINHGfU4cvsoGSrbD89S2MDxLK7S/edit)
 
 ### 3. Integrantes y Roles  
 Listado de los miembros del equipo, con sus respectivos roles y participación en el proyecto.  
