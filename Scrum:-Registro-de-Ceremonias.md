@@ -92,7 +92,7 @@ Conclusión:
 Este sprint inicial fue fundamental para acercarnos al proyecto, alinearnos como equipo y establecer una base sólida para el trabajo futuro. Nos permitió clarificar aspectos clave, definir roles y responsabilidades, y organizar los recursos y tiempos de manera eficiente. Gracias a este proceso, contamos con una hoja de ruta más clara que nos ayudará a avanzar con foco y coordinación hacia el cumplimiento de los requerimientos planteados, minimizando riesgos y optimizando esfuerzos.
 
 ## Retrospective
-Fecha: 23/04/2025
+Fecha: 24/04/2025
 
 Participantes:
 
