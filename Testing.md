@@ -9,7 +9,7 @@ Aquí encontrarás una hoja de cálculo con los escenarios y test cases planific
 A continuación, se presentan las planillas que documentan los test cases que han sido ejecutados:
 * **Planilla con Escenarios y Test cases ejecutados:** 
 Esta planilla contiene detalles sobre los escenarios y test cases que se han llevado a cabo, junto con los resultados de cada prueba.
-> [Test Cases Aplicacion - Reservas Medicas Mobile]()
+> [[Test Cases Aplicacion - Reservas Medicas Mobile]()](https://docs.google.com/spreadsheets/d/1hw2-1Gt_pCwJCtq-0l1dQkn4dEGo8liHLhF4cFoNKks/edit?gid=781553487#gid=781553487)
 
 
 * **Planilla con Escenarios y Test cases de Ciberseguridad:** 
