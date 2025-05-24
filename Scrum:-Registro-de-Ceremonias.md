@@ -135,11 +135,9 @@ Participantes:
 
 * Jon Arias (Scrum Master)
 * Mónica Antich
-* Jesica Aramayo
 * Matías Sorrentino
 * Alejo Lucero
 * Daniel Segall
-* Axel Cardozo
 * Florencia Maldonado
 * Leandro Santiago
 
@@ -162,11 +160,9 @@ Participantes:
 
 * Jon Arias (Scrum Master)
 * Mónica Antich
-* Jesica Aramayo
 * Matías Sorrentino
 * Alejo Lucero
 * Daniel Segall
-* Axel Cardozo
 * Florencia Maldonado
 * Leandro Santiago
 
@@ -193,11 +189,9 @@ Participantes:
 
 * Jon Arias (Scrum Master)
 * Mónica Antich
-* Jesica Aramayo
 * Matías Sorrentino
 * Alejo Lucero
 * Daniel Segall
-* Axel Cardozo
 * Florencia Maldonado
 * Leandro Santiago
 
