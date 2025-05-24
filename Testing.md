@@ -4,14 +4,14 @@ La fase de testing es crucial para garantizar que nuestra aplicación funcione d
 ##  Planificación de Test Cases: 
 Aquí encontrarás una hoja de cálculo con los escenarios y test cases planificados para ejecutar una vez que la aplicación esté completamente funcional:
 > [Test Cases Planificados para la App](https://docs.google.com/spreadsheets/d/1hw2-1Gt_pCwJCtq-0l1dQkn4dEGo8liHLhF4cFoNKks/edit?gid=1181254886#gid=1181254886)
-[Test Cases Planificados para la Página Web](https://docs.google.com/spreadsheets/d/1DhVbHFGCAG5hDng0pVzLiL3-KqiQyZQbn7Ig7UrMd4Q/edit?gid=1181254886#gid=1181254886)
+> [Test Cases Planificados para la Página Web](https://docs.google.com/spreadsheets/d/1DhVbHFGCAG5hDng0pVzLiL3-KqiQyZQbn7Ig7UrMd4Q/edit?gid=1181254886#gid=1181254886)
 
 ## Test Cases ejecutados 
 A continuación, se presentan las planillas que documentan los test cases que han sido ejecutados:
 * **Planilla con Escenarios y Test cases ejecutados:** 
 Esta planilla contiene detalles sobre los escenarios y test cases que se han llevado a cabo, junto con los resultados de cada prueba.
 > [Test Cases Aplicacion - Reservas Medicas Mobile](https://docs.google.com/spreadsheets/d/1hw2-1Gt_pCwJCtq-0l1dQkn4dEGo8liHLhF4cFoNKks/edit?gid=1481391357#gid=1481391357)
-[Test Cases Aplicacion - Reservas Medicas Web](https://docs.google.com/spreadsheets/d/1DhVbHFGCAG5hDng0pVzLiL3-KqiQyZQbn7Ig7UrMd4Q/edit?gid=1481391357#gid=1481391357)
+> [Test Cases Aplicacion - Reservas Medicas Web](https://docs.google.com/spreadsheets/d/1DhVbHFGCAG5hDng0pVzLiL3-KqiQyZQbn7Ig7UrMd4Q/edit?gid=1481391357#gid=1481391357)
 
 * **Planilla con Escenarios y Test cases de Ciberseguridad:** 
 En esta planilla, se documentan los casos de prueba específicos relacionados con la seguridad de la aplicación, asegurando que nuestros datos y los de los usuarios estén protegidos.
