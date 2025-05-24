@@ -4,6 +4,14 @@
 <h2>Introducción</h2>
 <p>El sistema Reservas Médicas nació como respuesta a la creciente necesidad de centros médicos por digitalizar sus servicios de gestión de turnos. Desarrollado inicialmente como proyecto académico, la plataforma ha evolucionado hasta convertirse en una solución dual (web y móvil) que permite a pacientes gestionar sus consultas médicas de forma remota y a los profesionales organizar mejor su agenda.</p>
 <p>La principal motivación detrás del desarrollo fue abordar las dificultades que enfrentan tanto pacientes como personal médico en el proceso tradicional de reserva de turnos: largos tiempos de espera telefónica, desorganización en agendas, y falta de seguimiento centralizado de historiales clínicos.</p>
+<p>El objetivo principal del sistema es facilitar el acceso a la salud mediante una herramienta tecnológica intuitiva, segura y eficiente que optimice el tiempo tanto de los pacientes como del personal médico. Asimismo, busca reducir los errores administrativos y mejorar la trazabilidad de la información clínica.</p>
+<p>Está orientado a centros médicos de tamaño pequeño y mediano, profesionales independientes de la salud, y pacientes que requieren un canal digital para organizar sus consultas sin depender de llamadas telefónicas o visitas presenciales.</p>
+<p>La plataforma permite el registro y autenticación de usuarios, visualización de especialidades médicas disponibles, reserva de turnos, notificaciones automáticas, carga de observaciones clínicas por parte del profesional, y un historial de turnos para seguimiento. A futuro, se proyecta integrar funcionalidades como recetas digitales y videollamadas para teleconsultas.</p>
+
+<p>A diferencia de otras soluciones comerciales, Reservas Médicas se destaca por ser adaptable, escalable y accesible. Fue diseñado teniendo en cuenta contextos donde los recursos tecnológicos pueden ser limitados, priorizando una experiencia de usuario sencilla, incluso en dispositivos con baja capacidad.</p>
+
+<p>El sistema fue desarrollado utilizando tecnologías modernas como Angular para el frontend, Django como framework backend, y una base de datos relacional. La versión móvil fue implementada con Android Studio en Java, permitiendo un acceso multiplataforma para mayor comodidad de los usuarios.</p>
+
 <h2>Arquitectura del Sistema</h2>
 <p>Actualmente, el proyecto se divide en dos componentes principales interconectados mediante un backend compartido:</p>
 <h3>Reservas Médicas Web</h3>
