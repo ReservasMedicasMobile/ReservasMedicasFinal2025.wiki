@@ -237,6 +237,127 @@ El mayor obstáculo es afrontar la pérdida de recursos, que afecta la distribuc
 
 Conclusión:
 
-Aunque la salida de los compañeros Jesica Aramayo, Axel Cardozo, supone un desafío, el equipo se propuso continuar dando el máximo y se pone a disposición para reorganizarse y continuar avanzando. Se tomarán medidas para optimizar el trabajo restante y asegurar que los objetivos del sprint se cumplan dentro de los plazos establecidos.
+Aunque la salida de los compañeros Jesica Aramayo, Axel Cardozo y Monica Antich, supone un desafío, el equipo se propuso continuar dando el máximo y se pone a disposición para reorganizarse y continuar avanzando. Se tomarán medidas para optimizar el trabajo restante y asegurar que los objetivos del sprint se cumplan dentro de los plazos establecidos.
 
 # Sprint 2
+## Planning
+Fecha: 16/04/2025
+Participantes:
+
+* Jon Arias (Scrum Master) 
+* Mónica Antich 
+* Jesica Aramayo 
+* Matías Sorrentino 
+* Alejo Lucero 
+* Daniel Segall 
+* Axel Cardozo 
+* Florencia Maldonado 
+* Leandro Santiago 
+
+La planning tuvo como temas destacados:
+
+* Revisión y análisis de los requerimientos del sprint 2.
+* Definición de los requerimientos funcionales.
+* Revisión del contenido existente y su relevancia para la planificación del sprint 2.
+* Reafirmación de roles dentro del equipo
+* Identificación de fortalezas y habilidades para la asignación adecuada de tareas
+* Definición de la estructura y organización de la Wiki, asegurando fácil acceso a la información relevante
+* Generación y carga inicial de historias de usuario con criterios de aceptación preliminares
+* Asignación de tareas específicas para cada miembro, enfocadas en el desarrollo de funcionalidades clave
+* Estimación de tiempos y plazos para cada tarea, con un calendario para cumplir con los entregables
+
+## Daily 1
+Fecha: 17/05/2025
+
+Participantes:
+
+* Jon Arias (Scrum Master)
+* Matías Sorrentino
+* Alejo Lucero
+* Daniel Segall
+* Florencia Maldonado
+* Leandro Santiago
+
+Temas tratados:
+
+* Revisión del avance de las tareas planificadas en el Sprint 2
+* Evaluación del desarrollo del catálogo de productos y servicios
+* Seguimiento del progreso en las funcionalidades de registro, login y CRUD ,modulo Contacto.
+* Confirmación del cumplimiento de plazos para las próximas tareas
+* Verificación del criterio estético de la App Mobile.
+
+Obstáculos:
+
+Por el monento no se identificaron inconvenientes relevantes en esta etapa.
+
+Conclusión:
+
+El equipo avanza conforme a lo planificado, con buena comunicación y coordinación. Se mantienen los tiempos estimados y se refuerza el compromiso para cumplir con los objetivos del sprint
+
+## Daily 2
+Fecha: 19/05/2024
+
+Participantes:
+
+* Jon Arias (Scrum Master)
+* Matías Sorrentino
+* Alejo Lucero
+* Daniel Segall
+* Florencia Maldonado
+* Leandro Santiago
+
+Temas tratados:
+
+* Revisión de los avances en el desarrollo de la web: progreso en el CRUD de usuarios y productos
+* Identificación de obstáculos técnicos y organizativos encontrados hasta la fecha
+* Tratamiento sobre dificultades en la integración los modilos y ajustes en las historias de usuario
+* Ajustes en la planificación y redistribución de tareas para mantener el ritmo de trabajo
+* Revisión de las tareas referentes a pasarela de pago en la App.
+
+Obstáculos:
+
+Necesidad de acelerar la documentación para mantener alineación en el proyecto
+Actualización de la wiki
+actulizacion de Doc IEEE-830
+Dificultades para incorporar la pasarela de pago
+
+Conclusión:
+La reunión permitió evaluar el progreso y detectar los principales desafíos que debemos enfrentar para no retrasar el sprint. Se sigue trabajando para cumplimentar las tareas en el lapso establecido.
+
+## Daily 3
+Fecha: 20/05/2025
+
+Participantes:
+
+* Jon Arias (Scrum Master)
+* Matías Sorrentino
+* Alejo Lucero
+* Daniel Segall
+* Florencia Maldonado
+* Leandro Santiago
+
+Temas tratados:
+
+Revisión del estado de avance de los desarrollos actuales.
+Discusión sobre el impacto y ajustes necesarios tras la salida de tres compañeros del equipo: **Mónica Antich, Jesica Aramayo y Axel Cardozo.**
+Se logro la reasignacion de tareas para cubrir las responsabilidades de los compañeros que abandonaron el proyecto.
+Evaluación de la carga de trabajo y posible replanificación para mantener el ritmo del sprint.
+Recordatorio de la importancia de la comunicación constante y apoyo mutuo en esta etapa.
+Se trato temas en cuanto a La buena vistas de la App y sus accesos respectivos.
+Se logor hacer las planificaciones de Testing de los modulos
+
+Obstáculos:
+
+El mayor obstáculo es afrontar la pérdida de recursos, que afecta la distribución de tareas y el ritmo de trabajo.
+Asi mismo se trabaja de manera ordenada para tratar de contrarestar los problemas que trajo aparentado la salida de lso compañeros 
+
+Conclusión:
+
+El equipo se propuso continuar dando el máximo y nos reorganizamos  y continuamos  avanzando. Se tomarán medidas para optimizar el trabajo restante y asegurar que los objetivos del sprint se cumplan dentro de los plazos establecidos.
+
+
+
+
+
+
+
