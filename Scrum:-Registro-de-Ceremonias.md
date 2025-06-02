@@ -28,13 +28,12 @@
 **Participantes:**
 * Jon Jonathan Arias (Scrum Master - Developer)
 * Mónica Antich (Developer)
-* Jesica Aramayo (Developer)
 * Florencia Maldonado (Developer)
 * Daniel Alejandro Segall (Developer)
 * Leandro Santiago (Developer)
 * Matías Sorrentino (Developer)
 * Luis Alejo Lucero (Developer)
-* Axel Cardozo (Developer)
+
 
 Objetivo del Sprint 0
 
