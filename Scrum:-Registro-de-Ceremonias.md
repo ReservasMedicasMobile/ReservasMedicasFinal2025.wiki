@@ -69,11 +69,9 @@ Participantes:
 
 * Jon Arias (Scrum Master) 
 * Mónica Antich 
-* Jesica Aramayo 
 * Matías Sorrentino 
 * Alejo Lucero 
 * Daniel Segall 
-* Axel Cardozo 
 * Florencia Maldonado 
 * Leandro Santiago 
 
@@ -97,11 +95,9 @@ Participantes:
 
 * Jon Arias (Scrum Master) 
 * Mónica Antich 
-* Jesica Aramayo 
 * Matías Sorrentino 
 * Alejo Lucero 
-* Daniel Segall 
-* Axel Cardozo 
+* Daniel Segall  
 * Florencia Maldonado 
 * Leandro Santiago 
 
@@ -244,13 +240,10 @@ Aunque la salida de los compañeros Jesica Aramayo, Axel Cardozo y Monica Antich
 Fecha: 16/04/2025
 Participantes:
 
-* Jon Arias (Scrum Master) 
-* Mónica Antich 
-* Jesica Aramayo 
+* Jon Arias (Scrum Master)   
 * Matías Sorrentino 
 * Alejo Lucero 
 * Daniel Segall 
-* Axel Cardozo 
 * Florencia Maldonado 
 * Leandro Santiago 
 
@@ -318,7 +311,7 @@ Obstáculos:
 
 Necesidad de acelerar la documentación para mantener alineación en el proyecto
 Actualización de la wiki
-actulizacion de Doc IEEE-830
+Actulizacion de Doc IEEE-830
 Dificultades para incorporar la pasarela de pago
 
 Conclusión:
