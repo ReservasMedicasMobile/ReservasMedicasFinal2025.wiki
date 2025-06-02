@@ -238,3 +238,5 @@ El mayor obstáculo es afrontar la pérdida de recursos, que afecta la distribuc
 Conclusión:
 
 Aunque la salida de los compañeros Jesica Aramayo, Axel Cardozo, supone un desafío, el equipo se propuso continuar dando el máximo y se pone a disposición para reorganizarse y continuar avanzando. Se tomarán medidas para optimizar el trabajo restante y asegurar que los objetivos del sprint se cumplan dentro de los plazos establecidos.
+
+# Sprint 2
