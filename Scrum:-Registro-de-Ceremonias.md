@@ -406,6 +406,42 @@ Conclusión:
 
 El equipo mantiene una actitud comprometida y enfocada en cumplir con los objetivos del sprint. Si bien no se presentan obstáculos relevantes, se identificó la necesidad de mejorar la gestión del tiempo para asegurar la finalización de todas las tareas pendientes. Se acordó reforzar la organización y priorización del trabajo restante para evitar demoras y mantener el ritmo de avance.
 
+## Retrospective
+Fecha: 03/06/2025
+
+Participantes:
+
+* Jon Arias (Scrum Master)
+* Matías Sorrentino
+* Alejo Lucero
+* Daniel Segall
+* Florencia Maldonado
+* Leandro Santiago
+
+Qué salió bien:
+
+* Se mantuvo una muy buena comunicación y compromiso entre todos los integrantes del equipo.
+* Las dailys permitieron llevar un control del avance real del sprint, detectar desvíos y ajustar las tareas a tiempo.
+* La planificación fue clara desde el principio y permitió trabajar con objetivos definidos para el Sprint 2.
+* Se cumplieron los desarrollos principales: funcionalidades clave como CRUD, login, registro, y módulo de contacto.
+* Se fortaleció la estética y funcionalidad de la App Mobile, cumpliendo con los criterios establecidos.
+* Hubo una actitud constante de colaboración y apoyo mutuo, con un clima de trabajo positivo.
+
+
+Qué podemos mejorar:
+
+* Fortalecer la documentación del proyecto para facilitar la continuidad y la integración de nuevas funcionalidades.
+* La gestión del tiempo en ciertas tareas podría optimizarse para evitar sobrecargas en etapas finales.
+* Mejorar la gestión de tareas y la redistribucion de forma más dinámica la carga de trabajo.
+* Se encontraron desafíos técnicos con la pasarela de pago, lo que exigió más esfuerzo de integración y coordinación.
+
+Plan de acción:
+
+* Establecer una rutina de actualización y revisión de la wiki del proyecto para mantener la documentación al día y accesible para todo el equipo.
+* Crear un protocolo para redistribuir tareas ante la eventual baja o ausencia de miembros del equipo, asegurando la continuidad del desarrollo.
+* Documentar más exhaustivamente los avances y decisiones técnicas en cada sprint, facilitando el seguimiento y el aprendizaje continuo.
+* Iniciar las pruebas funcionales de los módulos principales antes de la última semana del sprint, con el fin de detectar errores a tiempo y garantizar la calidad.
+
 
 
 
