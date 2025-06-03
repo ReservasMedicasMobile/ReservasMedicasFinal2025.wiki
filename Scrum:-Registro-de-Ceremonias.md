@@ -5,13 +5,13 @@
    - [Daily](#ceremonia-de-planning--sprint-0)
    - [Retrospective](#ceremonia-de-planning--sprint-0)
 
-2. **Sprint 1** (próximamente)
+2. **Sprint 1**
    - Planning Sprint 1
    - Daily Scrum
    - Review Sprint 1
    - Retrospective Sprint 1
 
-3. **Sprint 2** (próximamente)
+3. **Sprint 2**
    - Planning Sprint 2
    - Daily Scrum
    - Review Sprint 2
@@ -125,7 +125,7 @@ Plan de acción:
 
 # Sprint 1
 ## Planning
-Fecha: 28/04/2025
+Fecha: 15/05/2025
 Participantes:
 
 * Jon Arias (Scrum Master)
@@ -235,9 +235,42 @@ Conclusión:
 
 Aunque la salida de los compañeros Jesica Aramayo, Axel Cardozo y Monica Antich, supone un desafío, el equipo se propuso continuar dando el máximo y se pone a disposición para reorganizarse y continuar avanzando. Se tomarán medidas para optimizar el trabajo restante y asegurar que los objetivos del sprint se cumplan dentro de los plazos establecidos.
 
+## Retrospective
+Fecha: 15/05/2025
+
+Participantes:
+
+* Jon Arias (Scrum Master)
+* Matías Sorrentino
+* Alejo Lucero
+* Daniel Segall
+* Florencia Maldonado
+* Leandro Santiago
+
+Qué salió bien:
+
+* Se cumplieron los tiempos estimados en el Sprint 1, con un buen nivel de compromiso del equipo.
+* Avances sólidos en funcionalidades clave como login, registro y CRUD de productos y usuarios.
+* El equipo mostró una buena capacidad de adaptación frente a los desafíos técnicos y organizativos.
+* Comunicación fluida y colaboración constante entre los integrantes.
+* Se logró una revisión estética satisfactoria del sitio web.
+
+Qué podemos mejorar:
+
+* Fortalecer la documentación del proyecto para facilitar la continuidad y la integración de nuevas funcionalidades.
+* Anticipar y prever obstáculos como la salida de integrantes del equipo, generando estrategias de contingencia.
+* Mejorar la gestión de tareas ante imprevistos, redistribuyendo de forma más dinámica la carga de trabajo.
+* Aumentar la claridad en los criterios de avance para evitar retrabajos.
+
+Plan de acción:
+
+* Establecer una rutina de actualización y revisión de la wiki del proyecto.
+* Crear un protocolo para redistribuir tareas ante la baja de miembros del equipo.
+* Documentar más exhaustivamente los avances y decisiones técnicas en cada sprint.
+
 # Sprint 2
 ## Planning
-Fecha: 16/04/2025
+Fecha: 17/05/2025
 Participantes:
 
 * Jon Arias (Scrum Master)   
@@ -260,64 +293,6 @@ La planning tuvo como temas destacados:
 * Estimación de tiempos y plazos para cada tarea, con un calendario para cumplir con los entregables
 
 ## Daily 1
-Fecha: 17/05/2025
-
-Participantes:
-
-* Jon Arias (Scrum Master)
-* Matías Sorrentino
-* Alejo Lucero
-* Daniel Segall
-* Florencia Maldonado
-* Leandro Santiago
-
-Temas tratados:
-
-* Revisión del avance de las tareas planificadas en el Sprint 2
-* Evaluación del desarrollo del catálogo de productos y servicios
-* Seguimiento del progreso en las funcionalidades de registro, login y CRUD ,modulo Contacto.
-* Confirmación del cumplimiento de plazos para las próximas tareas
-* Verificación del criterio estético de la App Mobile.
-
-Obstáculos:
-
-Por el monento no se identificaron inconvenientes relevantes en esta etapa.
-
-Conclusión:
-
-El equipo avanza conforme a lo planificado, con buena comunicación y coordinación. Se mantienen los tiempos estimados y se refuerza el compromiso para cumplir con los objetivos del sprint
-
-## Daily 2
-Fecha: 19/05/2024
-
-Participantes:
-
-* Jon Arias (Scrum Master)
-* Matías Sorrentino
-* Alejo Lucero
-* Daniel Segall
-* Florencia Maldonado
-* Leandro Santiago
-
-Temas tratados:
-
-* Revisión de los avances en el desarrollo de la web: progreso en el CRUD de usuarios y productos
-* Identificación de obstáculos técnicos y organizativos encontrados hasta la fecha
-* Tratamiento sobre dificultades en la integración los modilos y ajustes en las historias de usuario
-* Ajustes en la planificación y redistribución de tareas para mantener el ritmo de trabajo
-* Revisión de las tareas referentes a pasarela de pago en la App.
-
-Obstáculos:
-
-Necesidad de acelerar la documentación para mantener alineación en el proyecto
-Actualización de la wiki
-Actulizacion de Doc IEEE-830
-Dificultades para incorporar la pasarela de pago
-
-Conclusión:
-La reunión permitió evaluar el progreso y detectar los principales desafíos que debemos enfrentar para no retrasar el sprint. Se sigue trabajando para cumplimentar las tareas en el lapso establecido.
-
-## Daily 3
 Fecha: 20/05/2025
 
 Participantes:
@@ -331,22 +306,108 @@ Participantes:
 
 Temas tratados:
 
-Revisión del estado de avance de los desarrollos actuales.
-Discusión sobre el impacto y ajustes necesarios tras la salida de tres compañeros del equipo: **Mónica Antich, Jesica Aramayo y Axel Cardozo.**
-Se logro la reasignacion de tareas para cubrir las responsabilidades de los compañeros que abandonaron el proyecto.
-Evaluación de la carga de trabajo y posible replanificación para mantener el ritmo del sprint.
-Recordatorio de la importancia de la comunicación constante y apoyo mutuo en esta etapa.
-Se trato temas en cuanto a La buena vistas de la App y sus accesos respectivos.
-Se logor hacer las planificaciones de Testing de los modulos
+Revisión del avance de las tareas planificadas en el Sprint 2
+Evaluación del desarrollo del catálogo de productos y servicios
+Seguimiento del progreso en las funcionalidades de registro, login y CRUD, modulo Contacto.
+Confirmación del cumplimiento de plazos para las próximas tareas
+Verificación del criterio estético de la App Mobile.
 
 Obstáculos:
 
-El mayor obstáculo es afrontar la pérdida de recursos, que afecta la distribución de tareas y el ritmo de trabajo.
-Asi mismo se trabaja de manera ordenada para tratar de contrarestar los problemas que trajo aparentado la salida de lso compañeros 
+Por el momento no se identificaron inconvenientes relevantes en esta etapa.
 
 Conclusión:
 
-El equipo se propuso continuar dando el máximo y nos reorganizamos  y continuamos  avanzando. Se tomarán medidas para optimizar el trabajo restante y asegurar que los objetivos del sprint se cumplan dentro de los plazos establecidos.
+El equipo avanza conforme a lo planificado, con buena comunicación y coordinación. Se mantienen los tiempos estimados y se refuerza el compromiso para cumplir con los objetivos del sprint en tiempo y forma.
+
+## Daily 2
+Fecha: 26/05/2024
+
+Participantes:
+
+* Jon Arias (Scrum Master)
+* Matías Sorrentino
+* Alejo Lucero
+* Daniel Segall
+* Florencia Maldonado
+* Leandro Santiago
+
+Temas tratados:
+
+Revisión de los avances en el desarrollo de la web: progreso en el CRUD de usuarios y productos
+Identificación de obstáculos técnicos y organizativos encontrados hasta la fecha
+Tratamiento sobre dificultades en la integración de los módulos y ajustes en las historias de usuario
+Ajustes en la planificación y redistribución de tareas para mantener el ritmo de trabajo
+Revisión de las tareas referentes a pasarela de pago en la App.
+
+Obstáculos:
+
+Necesidad de acelerar la documentación para mantener alineación en el proyecto
+Actualización de la wiki
+Actualización de Doc IEEE-830
+Dificultades para incorporar la pasarela de pago
+
+Conclusión:
+
+La reunión permitió evaluar el progreso y detectar los principales desafíos que debemos enfrentar para no retrasar el sprint. Se sigue trabajando para cumplimentar las tareas en el lapso establecido.
+
+## Daily 3
+Fecha: 30/05/2025
+
+Participantes:
+
+* Jon Arias (Scrum Master)
+* Matías Sorrentino
+* Alejo Lucero
+* Daniel Segall
+* Florencia Maldonado
+* Leandro Santiago
+
+Temas tratados:
+
+Revisión del estado de avance de los desarrollos actuales.
+Evaluación de la carga de trabajo para mantener el ritmo del sprint.
+Recordatorio de la importancia de la comunicación constante y apoyo mutuo en esta etapa.
+Se verificó la estética general de la App y sus accesos respectivos.
+Se revisaron planificaciones de Testing de los módulos
+
+Obstáculos:
+
+No hay mayores obstáculos en esta instancia del sprint.
+
+Conclusión:
+
+El equipo se propuso continuar dando el máximo y avanzar al ritmo esperado. El objetivo es optimizar el trabajo restante y seguir sin mayores desviaciones.
+
+## Daily 4
+Fecha: 02/06/2025
+
+Participantes:
+
+* Jon Arias (Scrum Master)
+* Matías Sorrentino
+* Alejo Lucero
+* Daniel Segall
+* Florencia Maldonado
+* Leandro Santiago
+
+Temas tratados:
+
+Verificación del avance de las tareas actuales
+Revisión de los puntos solicitados para el sprint en curso y porcentaje de cumplimiento
+Análisis de la documentación
+Revisión de los casos de testing
+
+Obstáculos:
+
+No hay mayores inconvenientes, pero si debemos optimizar los tiempos para finalizar todo lo requerido en el sprint.
+
+Conclusión:
+
+El equipo mantiene una actitud comprometida y enfocada en cumplir con los objetivos del sprint. Si bien no se presentan obstáculos relevantes, se identificó la necesidad de mejorar la gestión del tiempo para asegurar la finalización de todas las tareas pendientes. Se acordó reforzar la organización y priorización del trabajo restante para evitar demoras y mantener el ritmo de avance.
+
+
+
 
 
 
