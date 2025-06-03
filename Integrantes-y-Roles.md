@@ -1,7 +1,6 @@
  Integrante                  | Rol            | Condición  |
 |-----------------------------|----------------|------------|
 | Jon Jonathan Arias   | Scrum Master - Developer    | Presente   |
-| Mónica Antich               | Developer       | Presente   |
 | Florencia Maldonado    | Developer       | Presente   |
 | Daniel Alejandro Segall            | Developer       | Presente   |
 | Leandro Santiago          | Developer       | Presente   |
@@ -11,8 +10,6 @@
 
 
 * Jon Jonathan Arias - Mail: [jonjonathanarias1@gmail.com](mailto:jonjonathanarias1@gmail.com) / Usuario de GitHub: jonjonathanarias
-
-* Mónica Antich - Mail: [moniantich@gmail.com](mailto:moniantich@gmail.com) / Usuario de GitHub: MonicaAntich
 
 * Florencia Maldonado - Mail: [flor_maldonado13@hotmail.com](mailto:flor_maldonado13@hotmail.com) / Usuario de GitHub: MaldonF
 
