@@ -1,3 +1,3 @@
 Presentamos una breve introducción a nuestra aplicación Reservas Médicas Online, una solución pensada para facilitar la gestión de turnos médicos de forma rápida, segura y accesible. En este video, resumimos el problema que enfrentan muchos pacientes al momento de reservar una consulta y cómo nuestra app resuelve esta necesidad, mejorando la experiencia tanto para usuarios como para profesionales de la salud.
 
-[Video presentacion](https://drive.google.com/file/d/1AZ0ewWt73TUTPpfOqt6dwyxPqTkQ_FQ9/view?usp=sharing)
+[Video presentacion App](https://drive.google.com/file/d/1AZ0ewWt73TUTPpfOqt6dwyxPqTkQ_FQ9/view?usp=sharing)
