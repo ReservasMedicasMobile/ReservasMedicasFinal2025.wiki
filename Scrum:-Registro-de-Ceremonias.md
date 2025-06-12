@@ -1,9 +1,10 @@
 ## Índice de Ceremonias
 
 1. **Sprint 0**
-   - [Planning Sprint 0](#ceremonia-de-planning--sprint-0)
-   - [Daily](#ceremonia-de-planning--sprint-0)
-   - [Retrospective](#ceremonia-de-planning--sprint-0)
+   - Planning Sprint 0 
+   - Daily Scrum
+   - Review Sprint 0
+   - Retrospective Sprint 0
 
 2. **Sprint 1**
    - Planning Sprint 1
