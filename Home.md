@@ -14,6 +14,24 @@ A continuación se detallan los principales apartados disponibles en esta Wiki:
 Explicación visual de las capas que conforman el sistema: presentación (web/app), lógica de negocio (backend), y persistencia (base de datos).  
 [Ver diagrama de arquitectura](./Arquitectura-del-Sistema)
 
+#### 1.1 Modelo de Datos (DER)
+
+A continuación se presenta el **Diagrama Entidad-Relación (DER)** del sistema, que representa la estructura de la base de datos y las relaciones entre entidades clave como usuarios, profesionales, especialidades, turnos médicos, pagos, etc.
+
+![Diagrama Entidad-Relación]
+![Diagrama de Gestión de Turnos Médicos](https://github.com/user-attachments/assets/6ee6213c-45c2-443e-bbf8-400d1195ac52)
+
+
+**Descripción de entidades principales:**
+- **Usuario:** se registra, reserva turnos y pertenece a una mutual.
+- **Profesional:** ofrece servicios médicos y tiene una especialidad.
+- **Servicio / Turno Médico:** conecta usuarios y profesionales.
+- **Pago:** se genera por un turno médico reservado.
+- **Rol, Mutual y Especialidad:** entidades auxiliares que complementan al usuario y profesional.
+
+> 📌 *Este modelo asegura integridad referencial y facilita consultas eficientes en el sistema de reservas.*
+
+
 ### 2. Documento IEEE-830  
 Contiene el análisis completo de requerimientos funcionales y no funcionales, estructura del sistema y definiciones técnicas.  
 [Acceder al documento IEEE-830](https://docs.google.com/document/d/1FaxJyINHGfU4cvsoGSrbD89S2MDxLK7S/edit)
