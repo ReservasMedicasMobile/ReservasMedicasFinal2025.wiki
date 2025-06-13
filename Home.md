@@ -10,11 +10,11 @@ Este sistema permite a los pacientes registrarse, solicitar turnos, editar sus d
 
 A continuación se detallan los principales apartados disponibles en esta Wiki:
 
-## 1. Arquitectura del Sistema  
+### 1. Arquitectura del Sistema  
 Explicación visual de las capas que conforman el sistema: presentación (web/app), lógica de negocio (backend), y persistencia (base de datos).  
 [Ver diagrama de arquitectura](./Arquitectura-del-Sistema)
 
-### 1.1 Modelo de Datos (DER)
+#### 1.1 Modelo de Datos (DER)
 
 A continuación se presenta el **Diagrama Entidad-Relación (DER)** del sistema, que representa la estructura de la base de datos y las relaciones entre entidades clave como usuarios, profesionales, especialidades, turnos médicos, pagos, etc.
 
