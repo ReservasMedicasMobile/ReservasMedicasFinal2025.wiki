@@ -18,8 +18,8 @@ Explicación visual de las capas que conforman el sistema: presentación (web/ap
 
 A continuación se presenta el **Diagrama Entidad-Relación (DER)** del sistema, que representa la estructura de la base de datos y las relaciones entre entidades clave como usuarios, profesionales, especialidades, turnos médicos, pagos, etc.
 
-![Diagrama Entidad-Relación]
-![Diagrama de Gestión de Turnos Médicos](https://github.com/user-attachments/assets/6ee6213c-45c2-443e-bbf8-400d1195ac52)
+[![Diagrama de Gestión de Turnos Médicos](https://github.com/user-attachments/assets/6ee6213c-45c2-443e-bbf8-400d1195ac52)](https://github.com/user-attachments/assets/6ee6213c-45c2-443e-bbf8-400d1195ac52)
+
 
 
 **Descripción de entidades principales:**
