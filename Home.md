@@ -18,7 +18,7 @@ Explicación visual de las capas que conforman el sistema: presentación (web/ap
 
 A continuación se presenta el **Diagrama Entidad-Relación (DER)** del sistema, que representa la estructura de la base de datos y las relaciones entre entidades clave como usuarios, profesionales, especialidades, turnos médicos, pagos, etc.
 
-[![DER](https://drive.google.com/file/d/1peT-D6J-pkA4rzyFua2F6SqErYBrpogz/view?usp=sharing)
+[[DER](https://drive.google.com/file/d/1peT-D6J-pkA4rzyFua2F6SqErYBrpogz/view?usp=sharing)
 
 
 
